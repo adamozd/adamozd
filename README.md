@@ -24,6 +24,6 @@ Computer Science graduate of Toronto Metropolitan University, based in Toronto. 
 | **Web** | React, Next.js, Node, FastAPI, Flask, .NET, Tailwind |
 | **Cloud & DevOps** | Azure, AWS, Firebase, Bicep, Terraform, Git |
 
-## Say hi
+## Connect with me on Linkedin!
 
 [LinkedIn](https://www.linkedin.com/in/adem-ozdemr/)
