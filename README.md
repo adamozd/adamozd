@@ -1,31 +1,29 @@
-# Hi there, I'm Adem 👋
+# Hi, I'm Adem 👋
 
-### Software Engineer | Cloud, Data & AI
+**Software engineer working across AI, cloud, and full-stack.** I like the space between engineering and business: figuring out what people need, building it, and explaining the trade-offs.
 
-I am a Computer Science student at **Toronto Metropolitan University** (Class of 2026) building practical software across cloud, data, and AI. I have professional experience delivering solutions at **EY**, **Enbridge**, and **Messagepoint**.
+Computer Science graduate of Toronto Metropolitan University, based in Toronto. Previously at EY, Enbridge, and Messagepoint.
 
----
-## 🛠️ Languages & Tools
+## Experience
 
-### Backend
-Python · Java · C# · .NET · Node · Flask
+**AI Research Assistant, Toronto Metropolitan University**
 
-### Frontend
-HTML/CSS · TypeScript · JavaScript · React · Next.js · Tailwind
+**Cloud & Software Engineering Intern, EY**
 
-### Cloud & DevOps
-Azure · AWS · Firebase · Git · Jira · Terraform 
+**Business Analyst Intern (App Dev), Enbridge**
 
----
+**Technical & Business Solutions Intern, Messagepoint**
 
-### 🔭 Experience
 
-- 💼 **Cloud & SWE Intern @ Ernst&Young**: Part of the Cloud & SWE teams working on AI-driven DevOps solutions and Azure cloud infrastructure 🛠️
-- 💼 **Business Analyst Intern (App Dev) @ Enbridge**: Supported the Application Development team by building internal visualization tools and observability dashboards.
-- 💼 **Technical & Business Solutions Intern @ Messagepoint**: Collaborated with the Business Solutions Delivery team to automate implementation workflows and manage API integrations.
+## Tools
 
----
+| | |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, Java, C#, SQL |
+| **AI** | RAG, LLM pipelines, Gemini, IBM watsonx, Azure Custom Vision |
+| **Web** | React, Next.js, Node, FastAPI, Flask, .NET, Tailwind |
+| **Cloud & DevOps** | Azure, AWS, Firebase, Bicep, Terraform, Git |
 
-### 📫 Connect with me
+## Say hi
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adem-ozdemr/)
+[LinkedIn](https://www.linkedin.com/in/adem-ozdemr/)
